@@ -149,6 +149,9 @@ public class MainActivity extends Activity {
     void home() {
         screen("📚 ماکان یار");
         atHome = true;
+        ImageView logo = new ImageView(this);
+        logo.setImageResource(R.drawable.logo);
+        page.addView(logo, new LinearLayout.LayoutParams(-1, 450));
         card(text("✏️ لغت جدید امروز: " + addedToday() + " از " + prefs.getInt("limit", 10), 18),
                 Color.WHITE, INK);
         card(text("🔔 آماده‌ی مرور: " + due().size(), 20), 0xFFFFF3E0, 0xFFE65100);
